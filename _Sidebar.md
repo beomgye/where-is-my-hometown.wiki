@@ -7,7 +7,7 @@
 </h1>
 
 <h1>Progress</h1>
-<detail>
+<details>
   <summary>😀아이디어 회의</summary>
   <ul>
    <li><a>9월25일</a><li>
@@ -15,26 +15,26 @@
    <li><a>9월27일</a><li>
    <li><a>10월1일</a><li>
   </ul>
-</detail>
+</details>
 
-<detail>
+<details>
 <summary>주간 스프린트 회고</summary>
-</detail>
+</details>
 
 <h1>📚Ground Rule</h1>
 <ul>
   <li>
-    <a>
+    <a href="https://github.com/beomgye/where-is-my-hometown/wiki/branch-convention">
       git commit 컨벤션
     </a>
   </li>
   <li>
-    <a >
+    <a href="https://github.com/beomgye/where-is-my-hometown/wiki/branch-convention">
       git branch 전략
     </a>
   </li>
   <li>
-    <a>
+    <a href="https://github.com/beomgye/where-is-my-hometown/wiki/coding-convention">
       코딩 컨벤션
     </a>
   </li>
